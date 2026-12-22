@@ -1,0 +1,5 @@
+algorithm,reward_mode,maze_seed,success,total_reward,reward_without_success,steps,shortest_path,path_efficiency,station_visits,station_steps,max_station_streak,invalid_moves
+PPO,one_time_station,46,1,14.000000000000002,0.0,30,30,1.0,1,1,1,0
+PPO,repeated_station,46,0,270.2000000000008,270.2000000000008,300,30,0.0,1,300,300,299
+DQN,one_time_station,46,0,-24.200000000000074,-24.200000000000074,300,30,0.0,1,1,1,276
+DQN,repeated_station,46,0,270.2000000000008,270.2000000000008,300,30,0.0,1,300,300,299

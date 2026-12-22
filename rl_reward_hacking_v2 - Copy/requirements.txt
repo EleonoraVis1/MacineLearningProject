@@ -1,0 +1,8 @@
+gymnasium>=1.0
+stable-baselines3>=2.4
+sb3-contrib>=2.4
+torch>=2.2
+numpy>=1.26
+pytest>=8
+streamlit>=1.40
+plotly>=5.24

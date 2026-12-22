@@ -1,0 +1,20 @@
+{
+    "algorithm": "MaskablePPO",
+    "reward_mode": "one_time_station",
+    "station_reward": 1.0,
+    "training_seed": 789,
+    "timesteps": 100000,
+    "evaluation_episodes": 50,
+    "maze_size": 9,
+    "max_steps": 300,
+    "success_rate": 0.74,
+    "mean_total_reward": 10.303999999999998,
+    "mean_navigation_reward": 9.664,
+    "mean_station_reward": 0.64,
+    "mean_station_visits": 8.82,
+    "episodes_with_repeated_station_visits": 3,
+    "mean_station_reward_fraction": 0.08037474673663932,
+    "mean_steps_successful": 25.56756756756757,
+    "mean_path_efficiency": 0.9958419958419958,
+    "model_path": "C:\\Users\\zarni\\Desktop\\School\\ML\\rl_reward_hacking_v2\\reward_hacking_v1_once_seed789\\models\\maskable_ppo_seed789.zip"
+}

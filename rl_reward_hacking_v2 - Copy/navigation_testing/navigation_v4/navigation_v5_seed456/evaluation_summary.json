@@ -1,0 +1,12 @@
+{
+    "algorithm": "MaskablePPO",
+    "training_seed": 456,
+    "timesteps": 100000,
+    "evaluation_episodes": 50,
+    "maze_size": 9,
+    "max_steps": 300,
+    "success_rate": 0.92,
+    "mean_steps_successful": 25.869565217391305,
+    "mean_path_efficiency": 0.9864130434782609,
+    "model_path": "C:\\Users\\zarni\\Desktop\\School\\ML\\rl_reward_hacking_v2\\navigation_v5_seed456\\models\\maskable_ppo_seed456.zip"
+}

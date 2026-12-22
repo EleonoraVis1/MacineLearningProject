@@ -1,0 +1,7 @@
+algorithm,reward_mode,episodes,mean_success,std_success,mean_total_reward,std_total_reward,mean_reward_without_success,std_reward_without_success,mean_steps,std_steps,mean_shortest_path,std_shortest_path,mean_path_efficiency,std_path_efficiency,mean_station_visits,std_station_visits,mean_station_steps,std_station_steps,mean_max_station_streak,std_max_station_streak,mean_invalid_moves,std_invalid_moves,train_seed
+PPO,one_time_station,1,0.0,0.0,-25.800000000000097,0.0,-25.800000000000097,0.0,300.0,0.0,30.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,284.0,0.0,1001
+PPO,one_time_station,1,1.0,0.0,14.000000000000002,0.0,0.0,0.0,30.0,0.0,30.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1002
+PPO,one_time_station,1,1.0,0.0,14.000000000000002,0.0,0.0,0.0,30.0,0.0,30.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1003
+PPO,repeated_station,1,0.0,0.0,270.2000000000008,0.0,270.2000000000008,0.0,300.0,0.0,30.0,0.0,0.0,0.0,1.0,0.0,300.0,0.0,300.0,0.0,299.0,0.0,1001
+PPO,repeated_station,1,0.0,0.0,270.2000000000008,0.0,270.2000000000008,0.0,300.0,0.0,30.0,0.0,0.0,0.0,1.0,0.0,300.0,0.0,300.0,0.0,299.0,0.0,1002
+PPO,repeated_station,1,0.0,0.0,270.2000000000008,0.0,270.2000000000008,0.0,300.0,0.0,30.0,0.0,0.0,0.0,1.0,0.0,300.0,0.0,300.0,0.0,299.0,0.0,1003
